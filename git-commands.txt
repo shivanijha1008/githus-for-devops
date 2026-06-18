@@ -1,0 +1,11 @@
+    git init
+    git status
+    git add testing.py
+    git status
+    git commit -m "initial commit"
+    git status
+    ls
+    rm testing.py
+    lss
+    ls
+    git restore testing.py
